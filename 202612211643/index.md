@@ -1,0 +1,9 @@
+---
+time: 2026-12-21 16:43
+photos: [assets/YuanShen_20261221_16373830.png, assets/20261221164339.png]
+draft: false
+---
+
+所以为什么银行不能借钱？（认真）
+
+ip: 北国银行
