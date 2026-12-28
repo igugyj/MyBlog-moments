@@ -6,6 +6,6 @@ draft: false
 
 When you follow an active developer on GitHub, what happens to your GitHub Feed page? That’s why I asked AI to develop a script to solve this problem. If you have the same problem, this script may be helpful to you:
 
-> <https://github.com/igugyj/github-feed-filter>
+[igugyj/github-feed-filter](https://github.com/igugyj/github-feed-filter)
 
 ![redface](assets/redface.jpg)
