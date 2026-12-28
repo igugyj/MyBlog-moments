@@ -18,9 +18,13 @@ draft: false
 
 该怎么给我这项目定性呢？呃，算是自娱自乐的小玩具吧，如果加上一些本地功能，比如连上DSH，然后获得电脑agent能力，这“刃”也未尝不利呵。
 
-- 老规矩：<https://github.com/igugyj/Mail-bot>
-- 提示词来源：<https://jiupamiao.asia/p/1135>
-- 图源：<https://api.lolicon.app>
+老规矩：
+
+<https://github.com/igugyj/Mail-bot>
+
+提示词来源：<https://jiupamiao.asia/p/1135>
+
+图源：<https://api.lolicon.app>
 
 AI 之间亦有差距：12-5：oc/deepseek-v4.1-flash-free；12-6：nvidia/nemotron-3.5-bolt-e4b
 
