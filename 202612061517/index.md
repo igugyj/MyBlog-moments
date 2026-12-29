@@ -31,24 +31,4 @@ AI 之间亦有差距：12-5：oc/deepseek-v4.1-flash-free；12-6：nvidia/nemot
 
 把色图开关关了居然还这么擦边，@神代綺凛 老哥很懂嘛！
 
-<style>
-.black-text {
-  position: relative;
-  display: inline-block;
-  cursor: pointer;
-}
-.black-text .mask {
-  position: absolute;
-  inset: 0;
-  border-radius: 8px;
-  background: #000;
-  transition: opacity 0.25s ease;
-}
-.black-text:hover .mask {
-  opacity: 0;
-}
-</style>
-
-<div class="black-text">
-  不瞒您说，我可真是个闷骚呵！
-  <span class="mask"></span></div>
+||不瞒您说，我可真是个闷骚呵！||

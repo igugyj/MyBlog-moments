@@ -11,23 +11,6 @@ draft: false
 mood: 兴奋〔哇酷哇酷〕
 ---
 
-<style>
-.wubi-code {
-  position: relative;
-  display: inline-block;
-  cursor: pointer;
-}
-.wubi-code .mask {
-  position: absolute;
-  inset: 0;
-  background: #000;
-  transition: opacity 0.25s ease;
-}
-.wubi-code:hover .mask {
-  opacity: 0;
-}
-</style>
-
 - “我学五笔就是为了装逼”
 - “这五笔的重码率不得薄纱拼音输入法👍”
 - “什么叫上手难度极高？！”
@@ -36,9 +19,7 @@ mood: 兴奋〔哇酷哇酷〕
 - 正片叠底简直是世界上最伟大的发明啊我去！
 - 我拿到了每分钟三个字的好成绩，你也快来逝逝吧！
 - 欸，这五笔咋卸载啊？
-- `q fhwu ipbf i fcln krug`<div class="wubi-code">
-  我真学不动啦
-  <span class="mask"></span></div>
+- `q fhwu ipbf i fcln krug` ||我真学不动啦||
 
 <details>
 <summary>字根歌（86）</summary>
