@@ -3,6 +3,7 @@ time: 2026-05-23 00:36
 photos:
   - assets/PixPin_2026-05-23_00-35-40.png
 draft: false
+mood: 感叹
 ---
 
 起码累到自己了，不是么？

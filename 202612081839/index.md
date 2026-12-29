@@ -8,6 +8,7 @@ photos:
     assets/ca.png,
   ]
 draft: false
+mood: 偷税〔愉悦〕
 ---
 
 安娜丝塔夏，嘿嘿嘿！

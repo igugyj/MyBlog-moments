@@ -5,6 +5,7 @@ photos:
   - assets/fool.jpg
 
 draft: false
+mood: 平静
 ---
 
 <script src="/moments/202602170000/assets/fireworks.js" defer></script>

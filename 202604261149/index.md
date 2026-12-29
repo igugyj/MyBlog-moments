@@ -8,6 +8,7 @@ photos:
   - assets/image-1.png
   - assets/iw.png
 draft: false
+mood: 失望
 ---
 
 评价一下《异环》，话说我有资格评价吗？

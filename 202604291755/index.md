@@ -3,6 +3,7 @@ time: 2026-04-29 17:55
 photos:
   - assets/image.png
 draft: false
+mood: 平静
 ---
 
 

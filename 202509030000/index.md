@@ -3,6 +3,7 @@ time: 2025-09-03
 photos:
   [assets/fool.png, assets/image.png, assets/PixPin_2025-09-03_18-08-21.png]
 draft: false
+mood: 苦笑
 ---
 
 有时候我真的会怀疑自己肝上长了个人

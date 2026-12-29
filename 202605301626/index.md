@@ -3,6 +3,7 @@ time: 2026-05-30 16:26
 photos:
   - assets/image.png
 draft: false
+mood: 伤心
 ---
 
 三年的数据，因为磁盘错误，说没就没。😭😭😭

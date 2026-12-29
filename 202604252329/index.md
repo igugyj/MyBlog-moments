@@ -3,6 +3,7 @@ time: 2026-04-25 23:29
 photos:
   - assets/image.png
 draft: false
+mood: 高兴
 ---
 
 给自己的项目做了一个随笔的页面，嗯，参考了 QQ 空间，功能上支持 markdown，嗯，反正很多花里胡哨的功能都支持。

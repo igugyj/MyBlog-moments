@@ -2,6 +2,7 @@
 time: 2026-07-07 23:54
 photos:
 draft: false
+mood: 爱国
 ---
 
 我的底色？

@@ -3,6 +3,7 @@ time: 2026-09-17 18:58
 photos:
   - assets/PixPin_2026-09-17_17-25-24.png
 draft: false
+mood: 伤心
 ---
 
 There are always many regrets here.

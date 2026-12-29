@@ -8,6 +8,7 @@ photos:
   - assets/1000202865.jpg
   - assets/image.png
 draft: false
+mood: 平静
 ---
 
 人们总是有做不完的测试。我亦不例外。

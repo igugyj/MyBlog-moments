@@ -6,6 +6,7 @@ photos:
   - assets/image-1.png
   - assets/image-2.png
 draft: false
+mood: 怀疑
 ---
 
 `It's run, why?`

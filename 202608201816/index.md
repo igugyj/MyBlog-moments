@@ -4,6 +4,7 @@ photos:
   - assets/IMG20260819180347-small.png
   - assets/ej.jpg
 draft: false
+mood: 快乐
 ---
 
 第一次自己给自己理发，省钱，还可以DIY，但是没实力啊，先是自己尝试做了一个发型，但是感觉不对劲最后就推了，还是圆寸方便啊。

@@ -3,6 +3,7 @@ time: 2026-09-01 10:30
 photos:
   - assets/image.png
 draft: false
+mood: 快乐
 ---
 
 是的，B站的BV号给了我很大的启发，我可以用一个page服务聚合我所有的链接，甚至可以聚合那些`年年考年年错的链接`。

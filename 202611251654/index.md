@@ -8,6 +8,7 @@ photos:
     assets/wubizigenbiao.jpg,
   ]
 draft: false
+mood: 兴奋〔哇酷哇酷〕
 ---
 
 <style>

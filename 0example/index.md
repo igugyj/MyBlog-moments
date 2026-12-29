@@ -10,7 +10,7 @@ photos:
   - assets\411bf11ff0dfbd12dff6cd4ef699b4f6ca53a60d29ac295f8f40f867b9b089f2.png
   - assets\679fffe1d819c53abaed55ac3090ed51e6e8605e9375b3668a62c54c4bbc3b44-small.png
   - assets\679fffe1d819c53abaed55ac3090ed51e6e8605e9375b3668a62c54c4bbc3b44.png
-
+mood: 平静
 draft: true
 ---
 

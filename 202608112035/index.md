@@ -6,6 +6,7 @@ photos:
   - assets/PixPin_2026-08-11_20-35-09.png
   - assets/image.png
 draft: false
+mood: 凌乱
 ---
 
 这几日都在打游戏，很糟糕的那种，但是开心吧。

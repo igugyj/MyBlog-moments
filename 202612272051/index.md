@@ -6,6 +6,7 @@ photos:
     https://raw.githubusercontent.com/aliumutidiz/frame-rust/main/docs/assets/hero.webp,
   ]
 draft: false
+mood: 感叹
 ---
 
 不是，哥们，[你这个仓库](https://github.com/aliumutidiz/frame-rust)的star涨得太快了吧？上周你可还是`200`，现在怎么变`2K`啦？有点魔幻了。

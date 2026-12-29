@@ -8,6 +8,7 @@ photos:
   - assets/image.png
   - assets/image-1.png
 draft: false
+mood: 愉悦
 ---
 
 剧情抽象，女主好看，剧组有活（很难不相信是吸了才想出来的剧情），画风抽象，配音也非常独到……

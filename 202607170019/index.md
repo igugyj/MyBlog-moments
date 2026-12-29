@@ -4,6 +4,7 @@ photos:
   - assets/StarRail_20260717_00161051.png
   - assets/genimi_thinking.gif
 draft: false
+mood: 快乐
 ---
 
 神了，算法还会消耗token说是；

@@ -3,6 +3,7 @@ time: 2026-04-25 22:41
 photos:
   - assets/mem.png
 draft: false
+mood: 怅然
 ---
 
 看完了《四月是你的谎言》，belike：

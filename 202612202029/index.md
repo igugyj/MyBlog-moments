@@ -2,6 +2,7 @@
 time: 2026-12-20 20:29
 photos: [assets/image.png]
 draft: false
+mood: 感叹
 ---
 
 这叫我怎么选嘛！？
@@ -14,7 +15,7 @@ draft: false
 
 这首歌叫《夏の夜に散歩しよう》（让我们在夏夜去散步吧），借助项目[charl1e7/rpgm-viewer](https://github.com/charl1e7/rpgm-viewer)提取文件`www\audio\bgm\sanpoED.rpgmvo`得到`sanpoED.ogg`，存放于此，全网资源不多，网易有部分非官方源，歌词可以参考：[二次元 夏の夜に散歩しよう - 《あ、幽霊》啊,幽灵 的ED](https://www.233leyuan.com/post-detail/2055665742366593024)。我觉得很好听。
 
-<audio controls src="assets/sanpoED.ogg" autoplay=0 loop title="夏の夜に散歩しよう"></audio>
+<audio controls src="assets/sanpoED.ogg" loop title="夏の夜に散歩しよう"></audio>
 
 > 如果初次进入本页面无音频可考虑刷新以修正路径信息
 

@@ -3,6 +3,7 @@ time: 2026-02-17
 photos:
   - assets/PixPin_2025-09-07_18-32-09_20250907190847724545-1.png
 draft: false
+mood: 苦笑
 ---
 
 > [!NOTE]

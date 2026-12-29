@@ -4,6 +4,7 @@ photos:
   - assets/image.png
   - assets/cry.jpg
 draft: false
+mood: 感叹
 ---
 
 其实没有必要玩梗吧（指我自己），我也不是所谓“黑客”，唉。

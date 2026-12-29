@@ -4,6 +4,7 @@ photos:
   - assets/image.png
   - assets/talent.gif
 draft: false
+mood: 高兴
 ---
 
 我：这里的DeepSeek模型可以免费用吗？
